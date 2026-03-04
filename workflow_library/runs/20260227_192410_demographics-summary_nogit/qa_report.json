@@ -1,0 +1,15 @@
+{
+  "run_id": "20260227_192410_demographics-summary_nogit",
+  "checks": {
+    "output_exists": true,
+    "required_sheets_present": true,
+    "schema_failures_absent": true
+  },
+  "overlap_summary": {},
+  "percent_consistency": {},
+  "missingness_summary": {},
+  "schema_validation_failures": [],
+  "notes": [
+    "Includes numeric distribution diagnostics and clean categorical view sheets."
+  ]
+}

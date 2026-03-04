@@ -1,0 +1,54 @@
+{
+  "release_version": "1.0.0",
+  "created_at_utc": "2026-03-04T12:30:44.951689+00:00",
+  "assumptions": [
+    "Public release excludes direct identifiers and raw transcript text.",
+    "Restricted raw data is not distributed in the public bundle.",
+    "Sanitization applies to demographic summary workbook before export."
+  ],
+  "policy": {
+    "data_access_model": "tiered_open_restricted",
+    "public_data_policy": "no_raw_text_or_direct_identifiers"
+  },
+  "source_records": [
+    {
+      "source": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/frequency_tables_current.xlsx",
+      "destination": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/frequency_tables_current.xlsx",
+      "sanitize": false
+    },
+    {
+      "source": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/Question Task Demographic Data - Summary Tables.xlsx",
+      "destination": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/Question Task Demographic Data - Summary Tables.xlsx",
+      "sanitize": true
+    },
+    {
+      "source": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/v1_reliability_report.md",
+      "destination": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/v1_reliability_report.md",
+      "sanitize": false
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/Question Task Demographic Data - Summary Tables.xlsx",
+      "sha256": "08f3dacc46d6dd3040bc3c8d1331198bfb9e228864532a187ec370f8d5908b5a",
+      "size_bytes": 92228
+    },
+    {
+      "path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/frequency_tables_current.xlsx",
+      "sha256": "6092ca949cdcfb0342cb53a00dc7c8ff5302b2822e30291a2ace3b458cc9a9ef",
+      "size_bytes": 615458
+    },
+    {
+      "path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/synthetic/frequency_summary_demo.csv",
+      "sha256": "734d1731858ee739c0f90c9f6d44fa62789a20802c765156c0eec480957ece30",
+      "size_bytes": 314
+    },
+    {
+      "path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/v1_reliability_report.md",
+      "sha256": "8d6738dab31840f9caad726788149685d63295276e36f3fca585cd8f19ee046d",
+      "size_bytes": 3368
+    }
+  ],
+  "checksums_path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/checksums_sha256.txt",
+  "qa_report_path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/release/public/qa_public.json"
+}

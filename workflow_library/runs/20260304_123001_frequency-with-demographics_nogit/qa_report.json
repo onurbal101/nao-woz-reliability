@@ -1,0 +1,17 @@
+{
+  "run_id": "20260304_123001_frequency-with-demographics_nogit",
+  "checks": {
+    "output_exists": true,
+    "sheet_structure_preserved": true,
+    "all_enriched_rows_matched_demographics": true
+  },
+  "overlap_summary": {},
+  "percent_consistency": {},
+  "missingness_summary": {
+    "missing_demographics_rows": 0
+  },
+  "schema_validation_failures": [],
+  "notes": [
+    "Session-based sheets enriched; non-session sheets passed through unchanged."
+  ]
+}

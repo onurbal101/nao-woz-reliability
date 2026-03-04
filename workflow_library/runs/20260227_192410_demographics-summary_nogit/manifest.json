@@ -1,0 +1,55 @@
+{
+  "run_id": "20260227_192410_demographics-summary_nogit",
+  "workflow_slug": "demographics-summary",
+  "created_at_utc": "2026-02-27T19:24:10.297436Z",
+  "project_root": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability",
+  "git_hash": "nogit",
+  "assumptions": [
+    "Age is transformed from Years;Months to numeric years for descriptive statistics.",
+    "Categorical percentages are reported for both total and non-missing denominators."
+  ],
+  "filters": {
+    "sheets_to_process": [
+      "all participants",
+      "participants with demographic i"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "denominator_policy": "per-variable non-missing denominator for numeric summaries",
+  "sheet_aliases": {
+    "all participants:numeric": "num_all",
+    "all participants:categorical": "cat_all",
+    "all participants:clean_categorical": "cat_clean_all",
+    "all participants:clean_rules": "cat_clean_rules_all",
+    "participants with demographic i:numeric": "num_demog_subset",
+    "participants with demographic i:categorical": "cat_demog_subset",
+    "participants with demographic i:clean_categorical": "cat_clean_demog",
+    "participants with demographic i:clean_rules": "cat_clean_rules_demog"
+  },
+  "artifact_records": [
+    {
+      "canonical_path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/Question Task Demographic Data - Summary Tables.xlsx",
+      "run_copy_path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/workflow_library/runs/20260227_192410_demographics-summary_nogit/Question Task Demographic Data - Summary Tables_46907248cd2f.xlsx",
+      "sha256": "46907248cd2f4908c01d30236788574c102ce69554978950579ec83745b26f5e",
+      "size_bytes": 111481
+    }
+  ],
+  "row_counts": {
+    "numeric_rows_total": 182,
+    "categorical_rows_total": 1374,
+    "clean_categorical_rows_total": 306
+  },
+  "dropped_row_counts": {},
+  "warnings": [],
+  "software_versions": {
+    "python": "3.12.0",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "pydantic": "2.11.7",
+    "openpyxl": "3.1.5",
+    "xlsxwriter": "3.2.0",
+    "nbformat": "5.10.4"
+  }
+}

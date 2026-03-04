@@ -1,0 +1,36 @@
+{
+  "release_version": "1.0.0",
+  "created_at_utc": "2026-03-04T12:30:44.951528+00:00",
+  "checks": {
+    "sources_present": true,
+    "prohibited_columns_absent": true,
+    "checksums_written": true
+  },
+  "removed_columns": {
+    "Question Task Demographic Data - Summary Tables.xlsx": {
+      "num_all": [],
+      "cat_all": [],
+      "cat_clean_all": [],
+      "cat_clean_rules_all": [],
+      "num_demog_subset": [],
+      "cat_demog_subset": [],
+      "cat_clean_demog": [],
+      "cat_clean_rules_demog": [],
+      "summary_info": []
+    }
+  },
+  "removed_rows": {
+    "Question Task Demographic Data - Summary Tables.xlsx": {
+      "num_all": 0,
+      "cat_all": 248,
+      "cat_clean_all": 47,
+      "cat_clean_rules_all": 7,
+      "num_demog_subset": 0,
+      "cat_demog_subset": 233,
+      "cat_clean_demog": 44,
+      "cat_clean_rules_demog": 7,
+      "summary_info": 0
+    }
+  },
+  "violations": []
+}

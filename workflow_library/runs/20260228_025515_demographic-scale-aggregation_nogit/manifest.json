@@ -1,0 +1,45 @@
+{
+  "run_id": "20260228_025515_demographic-scale-aggregation_nogit",
+  "workflow_slug": "demographic-scale-aggregation",
+  "created_at_utc": "2026-02-28T02:55:15.859274Z",
+  "project_root": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability",
+  "git_hash": "nogit",
+  "assumptions": [
+    "Scale columns are inferred from item-like names beginning at column BB.",
+    "Aggregate columns are appended after existing columns."
+  ],
+  "filters": {
+    "scale_start_column_excel": "BB"
+  },
+  "schema_version": "1.0.0",
+  "denominator_policy": "row-level available-item denominator for *_avg calculations",
+  "sheet_aliases": {
+    "all participants": "all participants",
+    "participants with demographic i": "participants with demographic i"
+  },
+  "artifact_records": [
+    {
+      "canonical_path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/Question Task Demographic Data - Aggregated.xlsx",
+      "run_copy_path": "/Users/onurbal101/Downloads/20_Projects/NAO_WoZ/Reliability/workflow_library/runs/20260228_025515_demographic-scale-aggregation_nogit/Question Task Demographic Data - Aggregated_abe789458c4e.xlsx",
+      "sha256": "abe789458c4e0b3fd5999cb24c27f84a9e12d4394b1bbc23a6c20c93b0ff70be",
+      "size_bytes": 59193
+    }
+  ],
+  "row_counts": {
+    "sheets_processed": 2,
+    "total_rows_processed": 103
+  },
+  "dropped_row_counts": {},
+  "warnings": [],
+  "software_versions": {
+    "python": "3.12.0",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "pydantic": "2.11.7",
+    "openpyxl": "3.1.5",
+    "xlsxwriter": "3.2.0",
+    "nbformat": "5.10.4"
+  }
+}

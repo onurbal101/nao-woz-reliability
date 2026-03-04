@@ -1,0 +1,15 @@
+{
+  "run_id": "20260304_092329_demographic-scale-aggregation_nogit",
+  "checks": {
+    "output_exists": true,
+    "sheet_structure_preserved": true,
+    "aggregates_appended": true
+  },
+  "overlap_summary": {},
+  "percent_consistency": {},
+  "missingness_summary": {},
+  "schema_validation_failures": [],
+  "notes": [
+    "Workbook sheet structure is preserved; aggregate columns are appended."
+  ]
+}
