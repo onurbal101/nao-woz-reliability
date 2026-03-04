@@ -1,0 +1,59 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python / tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.python-version
+.uv-cache/
+
+# Environments
+.venv/
+venv/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local temporary files
+tmp/
+*.tmp
+*.bak
+
+# Restricted/raw inputs and participant-level sources (public-safe repo policy)
+Busra_V1/
+Zeynep_V1/
+Büşra/
+Büşra/
+Zeynep/
+Question Task Demographic Data.xlsx
+
+# Generated analysis outputs that may contain participant-level detail
+Question Task Demographic Data - Aggregated.xlsx
+frequency_tables_current.xlsx
+frequency_tables_current_with_demographics.xlsx
+coding_disagreements_grouped.xlsx
+
+# Notebook execution outputs (allow tracked canonical notebooks)
+# Keep generated release folder ignored by default except manifests/checksums.
+release/public/*
+!release/public/manifest_public.json
+!release/public/qa_public.json
+!release/public/checksums_sha256.txt
+
+# Local workflow run noise (manifests are intentionally tracked in this project)
+workflow_library/runs/*/artifacts/
+workflow_library/runs/*/*.xlsx
+workflow_library/runs/*/*.md
+workflow_library/runs/*/artifact_*
+
+# Local scratch output
+tmp_overlap_v1_check.txt

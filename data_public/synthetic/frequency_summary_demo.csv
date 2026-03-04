@@ -1,0 +1,7 @@
+session_id,condition,linguistic_type,if_fact,count_lines
+P001_QS1,informative,question,elicited,12
+P001_QS1,informative,question,not elicited,8
+P001_QS1,informative,statement,,15
+P002_QS2,non-informative,question,elicited,10
+P002_QS2,non-informative,question,not elicited,11
+P002_QS2,non-informative,statement,,19

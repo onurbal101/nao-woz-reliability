@@ -1,0 +1,82 @@
+name: ci
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      UV_CACHE_DIR: .uv-cache
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+
+      - name: Sync dependencies
+        run: uv sync --frozen --all-groups
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Type check
+        run: uv run mypy analysis_core scripts
+
+      - name: Unit and integration tests
+        run: uv run pytest -q tests
+
+      - name: Execute wrapper notebooks
+        run: |
+          if ls Busra_V1/*.xlsx >/dev/null 2>&1 && ls Zeynep_V1/*.xlsx >/dev/null 2>&1; then
+            ./run_all_publication_pipelines.sh
+          else
+            echo "Restricted source workbooks are not available in this environment; skipping notebook execution."
+          fi
+
+      - name: Build public release
+        run: |
+          if ls frequency_tables_current.xlsx >/dev/null 2>&1 && ls "Question Task Demographic Data - Summary Tables.xlsx" >/dev/null 2>&1; then
+            uv run python scripts/make_public_release.py --mode build
+          else
+            echo "Canonical source artifacts are not available; skipping public release build."
+          fi
+
+      - name: Check public release
+        run: |
+          if ls release/public/manifest_public.json >/dev/null 2>&1 && ls release/public/qa_public.json >/dev/null 2>&1; then
+            uv run python scripts/make_public_release.py --mode check
+          else
+            echo "Public release bundle is not present; skipping release check."
+          fi
+
+      - name: Upload run manifests
+        uses: actions/upload-artifact@v4
+        with:
+          name: workflow-runs
+          path: |
+            workflow_library/runs/run_index.csv
+            workflow_library/runs/*/manifest.json
+            workflow_library/runs/*/qa_report.json
+            workflow_library/runs/*/environment.txt
+
+      - name: Upload public release metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-release-metadata
+          path: |
+            release/public/manifest_public.json
+            release/public/qa_public.json
+            release/public/checksums_sha256.txt

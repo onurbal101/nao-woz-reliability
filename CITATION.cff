@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "NAO WoZ Reliability and Frequency Analysis Pipelines"
+message: "If you use this code, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Bal"
+    given-names: "Onur"
+repository-code: "https://github.com/onurbal101/nao-woz-reliability"
+url: "https://github.com/onurbal101/nao-woz-reliability"
+abstract: >
+  Reproducible reliability, frequency, and demographic analysis pipelines for
+  a NAO Wizard-of-Oz study, with manifest-based audit trails and public-release
+  privacy guardrails.
+keywords:
+  - reproducibility
+  - open science
+  - social science methods
+  - computational social science
+  - inter-rater reliability
+  - frequency analysis
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-03-04"
